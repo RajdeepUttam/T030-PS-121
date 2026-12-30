@@ -29,3 +29,6 @@ python -m pytest tests/
 - src/charges.py: Calculates parking, aerobridge, and towing charges.
 - src/outputs.py: Exports data to the required CSV formats.
 - src/main.py: The main integration entry point.
+
+## 🎥 Demo Video
+[Watch the 5-minute Demo Video](https://drive.google.com/file/d/1TimwS-EPDAEB0paskJhWF4Glx3INgQ6Y/view?usp=sharing)
